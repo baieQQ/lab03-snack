@@ -54,5 +54,7 @@ def advance_body(body: list[Cell], new_head: Cell, grow: bool) -> list[Cell]:
     The returned list always begins with ``new_head``.  When ``grow`` is True,
     keep every old segment.  Otherwise remove only the old tail.
     """
-    # TODO 4: build and return a new list.  Never call body.insert/pop/remove.
-    raise NotImplementedError("TODO 4: create the next body")
+    if grow:
+        return [new_head] + body
+    else:
+        return [new_head] + body[:-1]
