@@ -5,7 +5,7 @@ It translates keys, draws the board, and calls the four functions in logic.py.
 """
 
 from __future__ import annotations
-
+import random
 import argparse
 from dataclasses import dataclass
 
@@ -19,12 +19,20 @@ START_BODY: list[Cell] = [(200, 200), (180, 200), (160, 200)]
 START_DIRECTION: Direction = (1, 0)
 
 
+import random
+
 def choose_food(body: list[Cell]) -> Cell:
-    """Choose the first free cell deterministically for reproducible play."""
-    for y in range(0, HEIGHT, CELL):
-        for x in range(0, WIDTH, CELL):
-            if (x, y) not in body:
-                return (x, y)
+    """Randomly choose a free cell for the food."""
+    free_cells = [
+        (x, y) 
+        for y in range(0, HEIGHT, CELL) 
+        for x in range(0, WIDTH, CELL) 
+        if (x, y) not in body
+    ]
+    
+    if free_cells:
+        return random.choice(free_cells)
+        
     raise RuntimeError("board is full")
 
 
