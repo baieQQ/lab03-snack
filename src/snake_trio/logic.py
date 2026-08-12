@@ -42,9 +42,11 @@ def hit_wall(head: Cell, width: int, height: int, cell_size: int) -> bool:
     Legal y values begin at 0 and stop before ``height``.
     The head is aligned to the grid, so its top-left coordinate is enough.
     """
-    # TODO 3: check left, right, top, and bottom boundaries.
-    raise NotImplementedError("TODO 3: check four wall boundaries")
-
+    x, y = head
+    if(x < 0 or x >= width or y < 0 or y >= height):
+        return True
+    else:
+        return False
 
 def advance_body(body: list[Cell], new_head: Cell, grow: bool) -> list[Cell]:
     """Return the next snake body without changing ``body``.
