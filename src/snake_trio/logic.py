@@ -22,9 +22,10 @@ def next_head(head: Cell, direction: Direction, cell_size: int) -> Cell:
 
     Hint: calculate x and y separately.  Do not mutate any input.
     """
+    
     # TODO 1: replace this line with one return statement.
-    raise NotImplementedError("TODO 1: compute the next head")
-
+    
+    return (head[0] + direction[0] * cell_size,head[1] + direction[1] * cell_size)   
 
 def ate_food(head: Cell, food: Cell) -> bool:
     """Return True exactly when the snake head occupies the food cell.
@@ -32,6 +33,7 @@ def ate_food(head: Cell, food: Cell) -> bool:
     Hint: both values use the same ``(x, y)`` tuple format.
     """
     # TODO 2: replace this line with one boolean return statement.
+    
     raise NotImplementedError("TODO 2: compare head and food")
 
 
