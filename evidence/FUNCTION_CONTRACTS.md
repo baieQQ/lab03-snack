@@ -12,3 +12,4 @@ Write examples before implementation. Do not paste function bodies here.
 ## Example-to-test bridge
 
 For each function, convert at least one row above into a student-authored test. Write the expected observation before running it.
+
