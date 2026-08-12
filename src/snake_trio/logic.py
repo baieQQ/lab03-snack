@@ -31,8 +31,8 @@ def ate_food(head: Cell, food: Cell) -> bool:
 
     Hint: both values use the same ``(x, y)`` tuple format.
     """
-    # TODO 2: replace this line with one boolean return statement.
-    raise NotImplementedError("TODO 2: compare head and food")
+    return head == food
+    
 
 
 def hit_wall(head: Cell, width: int, height: int, cell_size: int) -> bool:
@@ -42,7 +42,7 @@ def hit_wall(head: Cell, width: int, height: int, cell_size: int) -> bool:
     Legal y values begin at 0 and stop before ``height``.
     The head is aligned to the grid, so its top-left coordinate is enough.
     """
-    # TODO 3: check left, right, top, and bottom boundaries.
+
     raise NotImplementedError("TODO 3: check four wall boundaries")
 
 
