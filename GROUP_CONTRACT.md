@@ -6,40 +6,26 @@ Complete this table together **before anyone edits Python**. Every member signs 
 
 | Item | Trio decision |
 |---|---|
-| Team name | |
-| Member 1 | |
-| Member 2 | |
-| Member 3 | |
-| GitHub repository URL | |
-| Communication channel | |
-| Normal response time | |
+| Team name | xxxx |
+| Member 1 | 哲瀚（組長） |
+| Member 2 | 彥婷  |
+| Member 3 | 昱安  |
+| GitHub repository URL | https://github.com/baieQQ/lab03-snack |
+| Communication channel | 課堂面對面；課後 LINE 群組 |
 
 ## How we will work
-
-| Contract question | Our explicit agreement |
-|---|---|
-| When and where will we work together? | |
-| How often will Driver, Navigator, and Tester/Recorder rotate? | After every completed TODO, unless we write another rule here: |
-| What must happen before a branch is merged? | At least one peer review and green public tests. Additional rule: |
-| How will we name branches and commits? | `todo-1-next-head`, `todo-2-food`, `todo-3-wall`, `todo-4-body`, `tests-and-debug`; truthful commit messages. Additional rule: |
-| How will we handle a disagreement? | Restate the contract, write one test, compare evidence, then ask a TA if still unresolved. Additional rule: |
-| What happens if someone will be late or absent? | |
-| When do we stop and ask the instructor/TA for help? | After 15 focused minutes, or immediately for setup/access problems. Additional rule: |
-| What L1 AI help is acceptable? | Explanation, hint, counterexample, test idea, traceback reading. Additional rule: |
-| What AI use is not acceptable? | Final function bodies, impersonating a member, silent copying, invented evidence. Additional rule: |
-| How will every member prove individual understanding? | Each person explains one contract, one test, and one GitHub decision. Additional rule: |
 
 ## First role rotation
 
 | Gate | Driver | Navigator | Tester / Recorder |
 |---|---|---|---|
-| Setup + baseline | | | |
-| TODO 1 | | | |
-| TODO 2 | | | |
-| TODO 3 | | | |
-| TODO 4 | | | |
-| Student tests + debug | | | |
-| Playable demo | | | |
+| Setup + baseline | 哲瀚 | 昱安 | 彥婷 |
+| TODO 1 | 哲瀚 | 昱安 | 彥婷 |
+| TODO 2 | 哲瀚 | 昱安 | 彥婷|
+| TODO 3 | 哲瀚 | 昱安 | 彥婷 |
+| TODO 4 | 哲瀚 | 昱安 | 彥婷 |
+| Student tests + debug | 每人駕駛自己的一個測試 | 互相審查（見 PR 分配） | 輪流 |
+| Playable demo | 組員B（操作遊戲） | 組員A | 曾哲瀚 |
 
 ## Signatures
 
